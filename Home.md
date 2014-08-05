@@ -8,6 +8,10 @@ This package produces Metagene-like plots to compare the behavior of DNA-interac
 
 Currently supported species are **human** and **mouse**.
 
+## How to do it… ##
+
+# Calculate the profile of ChIP peaks binding specific TSS regions #12 
+
 ## Authors ##
 
 Charles Joly Beauparlant, Fabien Claude Lamaze, Rawane Samb, Astrid Louise Deschenes and Arnaud Droit.
