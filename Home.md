@@ -12,6 +12,8 @@ Currently supported species are **human** and **mouse**.
 
 Charles Joly Beauparlant, Fabien Claude Lamaze, Rawane Samb, Astrid Louise Deschenes and Arnaud Droit.
 
+[http://bioinformatique.ulaval.ca/home]
+
 ## License ##
 
 This package and the underlying metagene code are distributed under the Artistic license 2.0. You are free to use and redistribute this software. 
