@@ -1,4 +1,3 @@
-
 metagene: A package to produce Metafeature plots
 ========================================================
 
