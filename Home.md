@@ -10,7 +10,7 @@ Currently supported species are **human** and **mouse**.
 
 ## How to do it… ##
 
-### Calculate the profile of ChIP peaks binding specific TSS regions ### 
+### Calculate the profile of ChIP peaks binding specific TSS regions - Examples
 
 
 ## Authors ##
