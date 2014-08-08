@@ -2,10 +2,10 @@
 
 ## Cas-Control example
 
-We want to analyse the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a group of TSS regions of interests. Your protocol includes two samples:
+We want to analyse the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a all known TSS regions in mouse. Our protocol includes two samples:
 an CREB enriched sample and a control sample without enrichment.
 
-We have already run the trimming, alignment and peaks calling steps. 
+We have already run the trimming, alignment steps. So, we have access to FastQ files and BAM files.
 
 In R:
 
@@ -14,7 +14,7 @@ In R:
 library(metagene)
 ```
 
-2. We create a vector containing the 2 alignment files used in the analysis:
+2. We then create a vector containing the 2 alignment files (BAM files) used in the analysis:
 ```
 bamFileCREB <- system.file("CREB.bam")
 bamFileCTRL <- system.file("ctrl.bam")
