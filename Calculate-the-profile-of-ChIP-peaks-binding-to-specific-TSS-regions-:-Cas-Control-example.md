@@ -10,10 +10,12 @@ You have already run the trimming, aligment and peaks calling steps.
 In R:
 
 1. Load metagene package
+```
+library(metagene)
+```
 
-
-2. You have to create a vector containing all the 2 alignment file present in the analysis :
-```{r bamFiles}
+2. You have to create a vector containing the 2 alignment files used in the analysis :
+```
 bamFileCREB <- system.file("CREB.bam")
 bamFileCTRL <- system.file("ctrl.bam")
 bamFiles <- c(bamFileCREB, bamFileCTRL)
