@@ -10,7 +10,7 @@ Currently supported species are **human** and **mouse**.
 
 ## How to do it… ##
 
-#### [Calculate the profile of ChIP peaks binding to specific TSS regions - Examples] (https://github.com/CharlesJB/metagene/wiki/Calculate-the-profile-of-ChIP-peaks-binding-to-TSS-regions-:-Cas-Control-example)
+#### [Calculate the profile of ChIP peaks binding to specific TSS regions ] (https://github.com/CharlesJB/metagene/wiki/Calculate-the-profile-of-ChIP-peaks-binding-to-specific-TSS-regions)
 
 
 ## Authors ##
