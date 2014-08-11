@@ -36,17 +36,17 @@ Step 3: Parse bam files... Done!
 Step 4: Merge matrix... Done!
 ```
 
-5. To generate a plot, we first have to create a list with the elements we wish to plot. The `groupsFeatures` contain the list of the element which can be used. Since we only have one ChIP sample for the CREB transcription factor, the `groupsFeatures` contains only one element. 
+5. To generate a plot, we first have to create a list containing the elements we wish to plot. The `groupsFeatures` holds the names of the elements which can be used. Since we only have one ChIP sample for the CREB transcription factor, the `groupsFeatures` contains only one element "allTSS". 
 ```
 names(groupsFeatures$matrix)
 [1] "allTSS"
 groupToPlot<-list(CREB=c("allTSS"))
 ```
 
-
+```
 DF<-plotMatrices(groupToPlot,data = groupsFeatures, binSize=50)
 ```
-The generated graphe shows the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a all known TSS regions in mouse.
+The generated graph shows the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a all known TSS regions in mouse.
 
 ![GREP all TSS graph](https://github.com/CharlesJB/metagene_img/blob/master/CREB_all_TSS_example/CREB_all_TSS_graph.png)
 
