@@ -37,6 +37,8 @@ Step 4: Merge matrix... Done!
 ```
 
 
+
+
 ## Case-control example
 
 We want to analyse the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a all known TSS regions in mouse. Our protocol includes two samples:
