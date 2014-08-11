@@ -1,10 +1,6 @@
 # Analyse the profile of ChIP peaks binding to TSS regions
 
-## 1. One sample example
-
-
-
-
+## 1. One sample example - CREB transcription factor
 
 We want to analyse the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a all known TSS regions in mouse. Our protocol includes one sample:
 an CREB enriched sample and a control sample without enrichment.
