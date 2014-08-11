@@ -26,7 +26,7 @@ groupsFeatures <- parseFeatures(bamFiles=bamFile, features,
 ```
 
 The status of achievement of each steps of the function is printed out while processing:
-``
+```
 Step 1: Prepare bam files... Done!
 Step 2: Prepare regions... Done!
 Step 3: Parse bam files...
