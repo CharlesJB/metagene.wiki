@@ -24,12 +24,16 @@ bamFile <- c(bamFileCREB)
 groupsFeatures <- parseFeatures(bamFiles=bamFile, features,  
                                 specie="mouse", maxDistance=10000)
 ```
-All steps will
+
+The status of achievement of each steps of the function is printed out while processing:
+``
 Step 1: Prepare bam files... Done!
 Step 2: Prepare regions... Done!
 Step 3: Parse bam files...
 [1] "allTSS"
 [1] "Current bam: /home/CREB.bam"
+Step 3: Parse bam files... Done!
+Step 4: Merge matrix... Done!
 ```
 
 
