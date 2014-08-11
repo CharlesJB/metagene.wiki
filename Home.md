@@ -15,7 +15,7 @@ Currently supported species are **human** and **mouse**.
 
 ## Authors ##
 
-Charles Joly Beauparlant, Fabien Claude Lamaze, Rawane Samb, Astrid Louise Deschenes and Arnaud Droit.
+Charles Joly Beauparlant, [Fabien Claude Lamaze](http://ca.linkedin.com/in/fabienlamaze/en "Fabien Claude Lamaze"), Rawane Samb, Astrid Louise Deschenes and [Arnaud Droit] (http://ca.linkedin.com/in/drarnaud "Arnaud Droit").
 
 See [Arnaud Droit Lab](http://bioinformatique.ulaval.ca/home/ "Arnaud Droit Lab") website.
 
