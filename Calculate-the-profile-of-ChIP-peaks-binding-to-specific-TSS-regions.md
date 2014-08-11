@@ -35,10 +35,7 @@ Step 3: Parse bam files...
 Step 3: Parse bam files... Done!
 Step 4: Merge matrix... Done!
 ```
-
-
-
-
+![GREP all TSS graph](https://github.com/CharlesJB/metagene_img/blob/master/CREB_all_TSS_example/CREB_all_TSS_graph.png)
 ## Case-control example
 
 We want to analyse the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a all known TSS regions in mouse. Our protocol includes two samples:
