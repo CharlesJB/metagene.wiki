@@ -19,7 +19,7 @@ library(metagene)
 bamFileCREB <- system.file("CREB.bam")
 bamFiles <- c(bamFileCREB)
 ```
-3. All TSS features have to be retreive (this step might take a while) and associate to the read density from the alignment file. The distance around TSS to include in the plot is fixed to 10000 by the maxDistance parameter. 
+3. All TSS features have to be retrieve (this step might take a while) and associate to the read density from the alignment file. The distance around TSS to include in the plot is fixed to 10000 by the maxDistance parameter. 
 ```
 groupsFeatures <- parseFeatures(bamFiles=bamFiles, features=features,  specie="mouse", maxDistance=10000)
 ```
