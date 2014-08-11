@@ -10,7 +10,7 @@ We want to analyse the profile of ChIP peaks binding sites of the CREB (cAMP res
 an CREB enriched sample and a control sample without enrichment.
 
 ![GREP all TSS graph](https://github.com/CharlesJB/metagene_img/blob/master/CREB_all_TSS_example/CREB_small.png)
-CREBCC BY-SA 3.0
+[GREP image from wikipedia](http://en.wikipedia.org/wiki/CREB#mediaviewer/File:CREB.png)
 
 We have already run the trimming, alignment steps. So, we have access to the aligned BAM file.
 
