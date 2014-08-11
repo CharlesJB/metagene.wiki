@@ -17,11 +17,11 @@ library(metagene)
 2. We then create a vector containing the alignment file (BAM file) used in the analysis:
 ```
 bamFileCREB <- system.file("CREB.bam")
-bamFiles <- c(bamFileCREB)
+bamFile <- c(bamFileCREB)
 ```
 3. All TSS features have to be retrieve (this step might take a while) and associate to the read density from the alignment file. The distance around TSS to include in the plot is fixed to 10000 by the maxDistance parameter. 
 ```
-groupsFeatures <- parseFeatures(bamFiles=bamFiles, features=features,  
+groupsFeatures <- parseFeatures(bamFiles=bamFile, features,  
                                 specie="mouse", maxDistance=10000)
 ```
 All steps will
@@ -29,7 +29,7 @@ Step 1: Prepare bam files... Done!
 Step 2: Prepare regions... Done!
 Step 3: Parse bam files...
 [1] "allTSS"
-[1] "Current bam: /home/astrid/R/x86_64-pc-linux-gnu-library/3.1/metagene/extdata/align1_rep1.bam"
+[1] "Current bam: /home/CREB.bam"
 ```
 
 
