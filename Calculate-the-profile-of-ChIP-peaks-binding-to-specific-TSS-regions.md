@@ -5,7 +5,7 @@
 We want to analyse the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a all known TSS regions in mouse. Our protocol includes one sample:
 an CREB enriched sample and a control sample without enrichment.
 
-![GREP all TSS graph](https://github.com/CharlesJB/metagene_img/blob/master/CREB_all_TSS_example/CREB_small.png)
+![CREB all TSS graph](https://github.com/CharlesJB/metagene_img/blob/master/CREB_all_TSS_example/CREB_small.png)
 [GREP image from wikipedia](http://en.wikipedia.org/wiki/CREB#mediaviewer/File:CREB.png)
 
 We have already run the trimming, alignment steps. So, we have access to the aligned BAM file.
