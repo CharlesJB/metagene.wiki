@@ -11,6 +11,8 @@ an CREB enriched sample and a control sample without enrichment.
 We have already run the trimming, alignment steps. So, we have access to the aligned BAM file.
 
 In R:
+
+
 1. First ordered list item
 2. Another item
 
