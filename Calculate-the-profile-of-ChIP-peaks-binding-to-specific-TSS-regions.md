@@ -17,7 +17,7 @@ In R:
     library(metagene)
     ```
     
-2. We then create a vector containing the alignment file (BAM file) used in the analysis:
+2. We then create a vector containing the alignment file (1 BAM file) used in the analysis:
     ```
     bamFileCREB <- system.file("CREB.bam")
     bamFile <- c(bamFileCREB)
