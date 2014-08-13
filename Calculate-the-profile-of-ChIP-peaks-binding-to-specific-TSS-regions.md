@@ -12,10 +12,6 @@ We have already run the trimming, alignment steps. So, we have access to the ali
 
 In R:
 
-
-1. First ordered list item
-2. Another item
-
 1. First, we load the metagene package:
 ```
 library(metagene)
