@@ -47,13 +47,13 @@ In R:
     groupToPlot<-list(CREB=c("allTSS"))
     ```
 
-6. The `plotMatrices` function is used to generate the plot. The list containing the elements to plot is passed to the `matricesGroups` parameter while the `groupsFeatures` object, created sooner, is passed to the `data` parameter. The `binSize` parameter sets the number of nucleotides included in each bin for the bootstrap step. The bootstrap step uses the data from all TSS to generate a confidence interval around the final plot. By default, a confidence interval of XX% is used. The smaller the `binSize` parameter is, the more refine the final plot will be and the more time consuming the bootstrap step will be.
+6. The `plotMatrices` function is used to generate the plot. The list containing the elements to plot is passed to the `matricesGroups` parameter while the `groupsFeatures` object, created sooner, is passed to the `data` parameter. The `binSize` parameter sets the number of nucleotides included in each bin for the bootstrap step. The bootstrap step uses the data from all TSS to generate a confidence interval around the final profile. By default, a confidence interval of 95% is used. The smaller the `binSize` parameter is, the more refine the final plot will be and the more time consuming the bootstrap step will be.
     ```
     DF<-plotMatrices(matricesGroups = groupToPlot, 
                   data = groupsFeatures, binSize = 50)
     ```
     
-    The generated graph shows the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor, with a confidence interval of XX%, for a all known TSS regions in mouse.
+    The generated graph shows the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor, with a confidence interval of 95%, for a all known TSS regions in mouse.
 
 ![GREP all TSS graph](https://github.com/CharlesJB/metagene_img/blob/master/CREB_all_TSS_example/CREB_all_TSS_graph.png)
 
