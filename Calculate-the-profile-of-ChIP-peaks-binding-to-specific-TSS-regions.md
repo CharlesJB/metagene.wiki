@@ -11,6 +11,9 @@ an CREB enriched sample and a control sample without enrichment.
 We have already run the trimming, alignment steps. So, we have access to the aligned BAM file.
 
 In R:
+1. test
+2. test
+
 
 1. First, we load the metagene package:
 ```
