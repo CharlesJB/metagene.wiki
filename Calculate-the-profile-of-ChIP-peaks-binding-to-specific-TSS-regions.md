@@ -40,7 +40,7 @@ In R:
     Step 4: Merge matrix... Done!
     ```
     
-5. To generate a plot, we first have to create a list containing the elements we wish to plot. The `groupsFeatures` holds the names of the elements which can be used. Since we only have one ChIP sample for the CREB transcription factor, the `groupsFeatures` contains only one element "allTSS". We create a list named CREB which contain the element "allTSS". The name of the list will be used as plot title. Finaly, this list has to be embedded in a generic list as it is the formal format expected by the `plotMatrices` function.
+5. To generate a plot, we first have to create a list containing the elements we wish to plot. The `groupsFeatures` holds the names of the elements which can be used. Since we only have one ChIP sample for the CREB transcription factor, the `groupsFeatures` contains only one element "allTSS". We create a list named CREB which contain the element "allTSS". The name of the list will be used as the plot title. Finaly, this list has to be embedded in a generic list as it is the formal format expected by the `plotMatrices` function.
     ```
     names(groupsFeatures$matrix)
     [1] "allTSS"
