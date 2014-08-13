@@ -26,7 +26,6 @@ bamFile <- c(bamFileCREB)
 groupsFeatures <- parseFeatures(bamFiles=bamFile, features,  
                                 specie="mouse", maxDistance=10000)
 ```
-
 The status of achievement of each steps of the function is printed out while processing:
 ```
 Step 1: Prepare bam files... Done!
