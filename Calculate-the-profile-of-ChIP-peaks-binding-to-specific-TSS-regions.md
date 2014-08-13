@@ -5,7 +5,7 @@
 We want to analyse the profile of ChIP peaks binding sites of the CREB (cAMP response element-binding protein) transcription factor for a all known TSS regions in mouse. Our protocol includes one sample:
 an CREB enriched sample and a control sample without enrichment.
 
-   ![CREB all TSS graph](https://github.com/CharlesJB/metagene_img/blob/master/CREB_all_TSS_example/CREB_small.png)
+    ![CREB all TSS graph](https://github.com/CharlesJB/metagene_img/blob/master/CREB_all_TSS_example/CREB_small.png)
 [GREP model from wikipedia](http://en.wikipedia.org/wiki/CREB#mediaviewer/File:CREB.png)
 
 We have already run the trimming, alignment steps. So, we have access to the aligned BAM file.
@@ -13,14 +13,14 @@ We have already run the trimming, alignment steps. So, we have access to the ali
 In R:
 
 1. First, we load the metagene package:
-```
-library(metagene)
-```
+    ```
+    library(metagene)
+    ```
 2. We then create a vector containing the alignment file (BAM file) used in the analysis:
-```
-bamFileCREB <- system.file("CREB.bam")
-bamFile <- c(bamFileCREB)
-```
+    ```
+    bamFileCREB <- system.file("CREB.bam")
+    bamFile <- c(bamFileCREB)
+    ```
 3. All TSS features have to be retrieve (this step might take a while) and associate to the read density from the alignment file. The distance around TSS to include in the plot is fixed to 10,000 by setting the maxDistance parameter. 
 ```
 groupsFeatures <- parseFeatures(bamFiles=bamFile, features,  
