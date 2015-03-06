@@ -34,6 +34,8 @@ A _metagene_ object is created using the BAM files and regions as parameters.
 
 ## 4. Extracting ChIP-Seq profiles
 
-The _metagene_ object contains function which enable the coverage extraction.
+The _metagene_ object contains variable which allow acces to coverage information.
 
-    profiles <- mg$coverages()
+    profiles <- mg$coverages
+
+The _profiles_ is a _SimpleRleList_ object. 
