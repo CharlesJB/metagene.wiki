@@ -39,3 +39,15 @@ The _metagene_ object contains variable which allow acces to coverage informatio
     profiles <- mg$coverages
 
 The _profiles_ is a _SimpleRleList_ object. 
+
+## 5. Converting into ChIP-Seq profiles vector
+
+The _profiles_ object can easily be converted into coverage vectors.
+
+    bamfile_align1_rep1 <- bam_files[1]
+    profiles_align1_rep1 <- profiles[[bamfile_align1_rep1]][[1]]
+    profiles_align1_rep1 <- lapply(profiles_align1_rep1, as.numeric)
+
+    bamfile_align1_rep2 <- bam_files[2]
+    profiles_align1_rep2 <- profiles[[bamfile_align1_rep2]][[1]]
+    profiles_align1_rep2 <- lapply(profiles_align1_rep2, as.numeric)
