@@ -2,7 +2,7 @@ With _metagene_ package, it is easy to extract the genomic profiles from BAM fil
 
 It can be done in few simple steps:
 
-## 1. Load _metagene_ package
+## 1. Loading _metagene_ package
 
 The _metagene_ package is mandatory. So, _metagene_ should be installed and loaded.
 
@@ -15,7 +15,7 @@ Aligned sequences are usually stored in BAM files. The BAM file(s) corresponding
     bam_files <- c(system.file("extdata/H3K4me1.bam", package = "ProfilesMetagene"),
                    system.file("extdata/H3K27ac.bam", package = "ProfilesMetagene"))
 
-## 2. Selection regions of interest
+## 2. Selecting regions of interest
 
 Usually, ChIP-Seq analysis are only done in regions of interest, such as TSS. So, regions of interest can be specified so that only those regions are extracted from BAM files. In this example, regions are kept in a text file and tranformed into GRanges objects. However, regions can come under different formats, such as BED files and GRanges objects.
 
