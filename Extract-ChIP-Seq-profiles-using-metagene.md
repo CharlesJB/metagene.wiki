@@ -1,0 +1,1 @@
+With metagene package, it is easy to extract the genomic profiles from bam files.
