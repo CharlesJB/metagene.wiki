@@ -32,12 +32,38 @@ We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 20
    names(regions) <- c("TssA", "TssBiv")
    regions
    ```
+
+Regions should look like that : 
+
+```
+## GRangesList object of length 2:
+## $TssA 
+## GRanges object with 23968 ranges and 1 metadata column:
+##           seqnames               ranges strand   |        name
+##              <Rle>            <IRanges>  <Rle>   | <character>
+##       [1]    chr10     [119301, 120300]      *   |      1_TssA
+##       [2]    chr10     [121801, 122800]      *   |      1_TssA
+##       [3]    chr10     [180401, 181400]      *   |      1_TssA
+##       [4]    chr10     [181701, 182700]      *   |      1_TssA
+##       [5]    chr10     [375101, 376100]      *   |      1_TssA
+##       ...      ...                  ...    ... ...         ...
+##   [23964]     chrY [21695401, 21696400]      *   |      1_TssA
+##   [23965]     chrY [21696801, 21697800]      *   |      1_TssA
+##   [23966]     chrY [21729101, 21730100]      *   |      1_TssA
+##   [23967]     chrY [21906201, 21907200]      *   |      1_TssA
+##   [23968]     chrY [22737101, 22738100]      *   |      1_TssA
+## 
+## ...
+## <1 more element>
+## -------
+## seqinfo: 25 sequences from an unspecified genome; no seqlengths
 ### 2. Load CHIP-Seq dataset
+```
    
 We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 2015), for more details on how the data were downloaded, please see the R/get_regions.R file.
 
 
-###  _metagene_ analysis
+### 3 _metagene_ analysis
 
 
 
