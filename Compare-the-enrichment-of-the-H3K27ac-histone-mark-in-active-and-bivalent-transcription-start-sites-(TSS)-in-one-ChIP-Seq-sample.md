@@ -6,6 +6,8 @@ There are 2 kinds of experimental designs that can be used for a _metagene_ anal
 
 In this vignette, the enrichment of the H3K27ac histone mark in two groups of transcription start sites (TSS), active and bivalent, will be compared.
 
+This example illustrates how metagene can statistically test differences between groups within an experiment.
+
 ### 1. Load _metagene_ package
 
 In R, we must first load the _metagene_ package:
