@@ -107,17 +107,28 @@ mg <- metagene$new(regions = regions, bam_files = bam_files, cores = 2)
 #save(mg, file = "mg.RData")
 ```
 
-### 4. Produce _metagene_ graph
+### 4. _metagene_ graph
 
 Produce the graphs
 
-The _plot()_ function allows us to create a _metagene_ graph. By default, the graphwill contain a profile for each combination of group of regions and BAM file. In this example, we have 2 groups of regions (TssA and TssBiv) and 4 BAM files (2 samples and 2 controls).
+The _plot()_ function allows us to create a _metagene_ graph. By default, the graph will contain a profile for each combination of group of regions and BAM file. In this example, we have 2 groups of regions (TssA and TssBiv) and 4 BAM files (2 samples and 2 controls).
 
 Since we only want to produce a single profile for the TssA and TssBiv groups of regions, we have to use the _design_ we produced previously. Other than the samples column that contains the names of the BAM files, there is only one column in the _design_ object. This means that there will only be 1 profile plotted for each group of regions (2 profiles in this example).
 
 ```
 df <- mg$plot(design = design, bin_size = 10)
 ```
+```
+## [1] "H3K27ac_TssA"
+## [1] "H3K27ac_TssBiv"
+```
+
+
+The _metagene_ object can be saved:
+```
+save(mg, file = "mg.RData")
+```
+
 
 ## References
 
