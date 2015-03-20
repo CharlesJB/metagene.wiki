@@ -31,6 +31,7 @@ We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 20
    regions <- GenomicRanges::GRangesList(TssA, TssBiv)
    names(regions) <- c("TssA", "TssBiv")
    regions
+   ```
 
 ## References
 
