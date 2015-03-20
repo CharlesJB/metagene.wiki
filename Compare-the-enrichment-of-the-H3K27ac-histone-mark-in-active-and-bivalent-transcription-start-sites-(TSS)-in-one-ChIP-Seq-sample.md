@@ -107,7 +107,7 @@ mg <- metagene$new(regions = regions, bam_files = bam_files, cores = 2)
 #save(mg, file = "mg.RData")
 ```
 
-### 4. _metagene_ graph
+### 4. _metagene_ graph TssA vs TssBis
 
 Produce the graphs
 
@@ -130,6 +130,18 @@ The _metagene_ object can be saved:
 save(mg, file = "mg.RData")
 ```
 
+### 5. _metagene_ graph TssA only
+
+If we only wanted to plot the profile for one group of region, we could have specified it using the regions_group parameter. This parameter is a vector of the names of the regions we want to keep for the current _metagene_ plot.
+
+```
+df <- mg$plot(design = design, regions_group = "TssA")
+```
+```
+## [1] "H3K27ac_TssA"
+```
+
+![H3K27ac tssA graph](https://github.com/CharlesJB/metagene_img/blob/master/H3K27ac/H3K27ac_tssA.png)
 
 ## References
 
