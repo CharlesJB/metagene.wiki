@@ -14,6 +14,8 @@ Currently supported species are **human** and **mouse**.
 
 #### [Extract ChIP-Seq profiles values from metagene output ](https://github.com/CharlesJB/metagene/wiki/Extract-ChIP-Seq-profiles-using-metagene)
 
+#### [Compare the enrichment of the H3K27ac histone mark in active and bivalent transcription start sites (TSS)](https://github.com/CharlesJB/metagene/wiki/Compare-the-enrichment-of-the-H3K27ac-histone-mark-in-active-and-bivalent-transcription-start-sites-(TSS))
+
 ## Authors ##
 
 [Charles Joly Beauparlant](http://ca.linkedin.com/pub/charles-joly-beauparlant/89/491/3b3 "Charles Joly Beauparlant"), [Fabien Claude Lamaze](http://ca.linkedin.com/in/fabienlamaze/en "Fabien Claude Lamaze"), [Rawane Samb](http://ca.linkedin.com/in/rawanesamb "Rawane Samb"), [Astrid Louise Deschenes](http://ca.linkedin.com/in/astriddeschenes "Astrid Louise Deschenes") and [Arnaud Droit] (http://ca.linkedin.com/in/drarnaud "Arnaud Droit").
