@@ -123,6 +123,7 @@ df <- mg$plot(design = design, bin_size = 10)
 ## [1] "H3K27ac_TssBiv"
 ```
 
+![H3K27ac graph](https://github.com/CharlesJB/metagene_img/blob/master/H3K27ac/H3K27ac_tssA_vs_tssBiv.png)
 
 The _metagene_ object can be saved:
 ```
