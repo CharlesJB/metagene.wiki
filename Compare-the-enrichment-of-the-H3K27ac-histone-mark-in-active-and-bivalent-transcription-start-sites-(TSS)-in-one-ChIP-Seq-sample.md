@@ -4,18 +4,29 @@
 
 There are 2 kinds of experimental designs that can be used for a _metagene_ analysis. This document will introduce the first kind, which is the comparison of two groups of regions from the same ChIP-Seq sample.
 
-In this vignette, the enrichment of the H3K27ac histone mark in two groups of transcription start sites (TSS), active and bivalent, will be compared.
+In this vignette, the enrichment of the H3K27ac histone mark in two groups of transcription start sites (TSS), active and bivalent, will be compared. More information about those data can be found here : [http://egg2.wustl.edu/roadmap/web_portal/chr_state_learning.html#exp_18state](http://egg2.wustl.edu/roadmap/web_portal/chr_state_learning.html#exp_18state)
 
 This example illustrates how metagene can statistically test differences between groups within an experiment.
 
 ### 1. Load _metagene_ package
 
-In R, we must first load the _metagene_ package:
+In R, we must first load the _packrat_ package which enable data usage:
 
-    ```
-    library(metagene)
-    ```
- 
+```
+suppressMessages(library(packrat))
+packrat::on("../")
+```
+```
+## Packrat mode on. Using library in directory:
+## - "/Users/Charles/projects/metageneVignettes/packrat/lib"
+```
+
+Then, we can load _metagene_ package:
+
+```
+suppressMessages(library(metagene))
+``` 
+
 ### 2. Load TSS of interests
    
 We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 2015), for more details on how the data were downloaded, please see the R/get_regions.R file.
