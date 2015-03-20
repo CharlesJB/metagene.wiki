@@ -12,6 +12,7 @@ Currently supported species are **human** and **mouse**.
 
 #### [Calculate the profile of ChIP peaks binding to specific TSS regions ] (https://github.com/CharlesJB/metagene/wiki/Calculate-the-profile-of-ChIP-peaks-binding-to-specific-TSS-regions)
 
+#### [Extract ChIP-Seq profiles values from metagene output ](https://github.com/CharlesJB/metagene/wiki/Extract-ChIP-Seq-profiles-using-metagene)
 
 ## Authors ##
 
