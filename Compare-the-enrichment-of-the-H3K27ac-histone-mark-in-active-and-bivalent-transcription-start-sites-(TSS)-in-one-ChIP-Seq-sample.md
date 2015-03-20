@@ -14,7 +14,7 @@ In R, we must first load the _metagene_ package:
     library(metagene)
     ```
  
-### 2. Load CHIP-Seq dataset
+### 2. Load TSS of interests
    
 We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 2015), for more details on how the data were downloaded, please see the R/get_regions.R file.
 
@@ -57,10 +57,19 @@ Regions should look like that :
 ## <1 more element>
 ## -------
 ## seqinfo: 25 sequences from an unspecified genome; no seqlengths
-### 2. Load CHIP-Seq dataset
 ```
-   
-We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 2015), for more details on how the data were downloaded, please see the R/get_regions.R file.
+
+### 3 Loading ChIP-Seq dataset
+
+For the ChIP-Seq of the H3K27ac histone mark, we will use the [Add accessions] file from ENCODE. The _ENCFF000AKF.bam_ and _ENCFF000AKI.bam_ files are two replicates from the same experiment and _ENCFF000AHC.bam_ and _ENCFF000AHD.bam_ are the recommended control files.
+
+```
+bam_files <- c("../inst/extdata/ENCFF000AKF.bam",
+               "../inst/extdata/ENCFF000AKI.bam",
+               "../inst/extdata/ENCFF000AHC.bam",
+               "../inst/extdata/ENCFF000AHD.bam")
+bam_files
+```
 
 
 ### 3 _metagene_ analysis
