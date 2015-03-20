@@ -33,7 +33,7 @@ We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 20
    regions
    ```
 
-Regions should look like that : 
+Regions should look like that: 
 
 ```
 ## GRangesList object of length 2:
@@ -59,7 +59,7 @@ Regions should look like that :
 ## seqinfo: 25 sequences from an unspecified genome; no seqlengths
 ```
 
-### 3 Loading ChIP-Seq dataset
+### 3. Loading ChIP-Seq dataset
 
 For the ChIP-Seq of the H3K27ac histone mark, we will use the [Add accessions] file from ENCODE. The _ENCFF000AKF.bam_ and _ENCFF000AKI.bam_ files are two replicates from the same experiment and _ENCFF000AHC.bam_ and _ENCFF000AHD.bam_ are the recommended control files.
 
@@ -71,10 +71,53 @@ bam_files <- c("../inst/extdata/ENCFF000AKF.bam",
 bam_files
 ```
 
+The _bam_files_ object should have 4 elements:
 
+```
+## [1] "../inst/extdata/ENCFF000AKF.bam" "../inst/extdata/ENCFF000AKI.bam"
+## [3] "../inst/extdata/ENCFF000AHC.bam" "../inst/extdata/ENCFF000AHD.bam"
+```
+
+### 4. Experimental design
+
+Since multiple samples should be included in the same profile (we need to combine the replicates and remove the control), we have to produce a design so that _metagene_ will know how to deal correctly with each file.
+
+```
+design <- data.frame(samples = bam_files, H3K27ac = c(1,1,2,2))
+design
+```
+
+The design uses 1 for a dataset and 2 for a control. It should look like:
+
+```
+##                           samples H3K27ac
+## 1 ../inst/extdata/ENCFF000AKF.bam       1
+## 2 ../inst/extdata/ENCFF000AKI.bam       1
+## 3 ../inst/extdata/ENCFF000AHC.bam       2
+## 4 ../inst/extdata/ENCFF000AHD.bam       2
+```
 ### 3 _metagene_ analysis
 
+The first step is to create a _metagene_ object using _ metagene$new()_ function. The goal of this first _metagene_ step is to extract the coverage from all BAM files in the _bam_files_ object and to normalize the signal. Since this step can be computationally intensive, we do not want to do it every time we want to experiment with a new design. Thus, it is a good idea to extract the coverage from every BAM files in a single step, save the results in RData format and then explore different designs. The `design` object will be used in next steps.
 
+```
+mg <- metagene$new(regions = regions, bam_files = bam_files, cores = 2)
+# We could save this object to avoid re-doing this computationally intensive
+# step:
+#save(mg, file = "mg.RData")
+```
+
+### 4. Produce _metagene_ graph
+
+Produce the graphs
+
+The _plot()_ function allows us to create a _metagene_ graph. By default, the graphwill contain a profile for each combination of group of regions and BAM file. In this example, we have 2 groups of regions (TssA and TssBiv) and 4 BAM files (2 samples and 2 controls).
+
+Since we only want to produce a single profile for the TssA and TssBiv groups of regions, we have to use the _design_ we produced previously. Other than the samples column that contains the names of the BAM files, there is only one column in the _design_ object. This means that there will only be 1 profile plotted for each group of regions (2 profiles in this example).
+
+```
+df <- mg$plot(design = design, bin_size = 10)
+```
 
 ## References
 
