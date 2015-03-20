@@ -8,13 +8,16 @@ This package produces Metagene-like plots to compare the behavior of DNA-interac
 
 Currently supported species are **human** and **mouse**.
 
+## Examples using real biological data ##
+
+#### [Compare the enrichment of the H3K27ac histone mark in active and bivalent transcription start sites (TSS)](https://github.com/CharlesJB/metagene/wiki/Compare-the-enrichment-of-the-H3K27ac-histone-mark-in-active-and-bivalent-transcription-start-sites-(TSS))
+
+
 ## How to do it… ##
 
 #### [Calculate the profile of ChIP peaks binding to specific TSS regions ] (https://github.com/CharlesJB/metagene/wiki/Calculate-the-profile-of-ChIP-peaks-binding-to-specific-TSS-regions)
 
 #### [Extract ChIP-Seq profiles values from metagene output ](https://github.com/CharlesJB/metagene/wiki/Extract-ChIP-Seq-profiles-using-metagene)
-
-#### [Compare the enrichment of the H3K27ac histone mark in active and bivalent transcription start sites (TSS)](https://github.com/CharlesJB/metagene/wiki/Compare-the-enrichment-of-the-H3K27ac-histone-mark-in-active-and-bivalent-transcription-start-sites-(TSS))
 
 ## Authors ##
 
