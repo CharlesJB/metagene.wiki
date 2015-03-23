@@ -100,7 +100,7 @@ design <- data.frame(samples = bam_files, H3K27ac = c(1,1,2,2))
 design
 ```
 
-The design uses 1 for a dataset and 2 for a control. It should look like:
+The `design` uses 1 for a dataset and 2 for a control. It should look like:
 
 ```
 ##                           samples H3K27ac
@@ -111,7 +111,7 @@ The design uses 1 for a dataset and 2 for a control. It should look like:
 ```
 ### 3 _metagene_ analysis
 
-The first step is to create a _metagene_ object using _ metagene$new()_ function. The goal of this first _metagene_ step is to extract the coverage from all BAM files in the _bam_files_ object and to normalize the signal. Since this step can be computationally intensive, we do not want to do it every time we want to experiment with a new design. Thus, it is a good idea to extract the coverage from every BAM files in a single step, save the results in RData format and then explore different designs. The `design` object will be used in next steps.
+The first step is to create a `metagene` object using `metagene$new()` function. The goal of this first _metagene_ step is to extract the coverage from all BAM files in the `bam_files` object and to normalize the signal. Since this step can be computationally intensive, we do not want to do it every time we want to experiment with a new design. Thus, it is a good idea to extract the coverage from every BAM files in a single step, save the results in RData format and then explore different designs. The `design` object will be used in next steps.
 
 ```
 mg <- metagene$new(regions = regions, bam_files = bam_files, cores = 2)
@@ -124,9 +124,9 @@ mg <- metagene$new(regions = regions, bam_files = bam_files, cores = 2)
 
 Produce the graphs
 
-The _plot()_ function allows us to create a _metagene_ graph. By default, the graph will contain a profile for each combination of group of regions and BAM file. In this example, we have 2 groups of regions (TssA and TssBiv) and 4 BAM files (2 samples and 2 controls).
+The `plot()` function allows us to create a _metagene_ graph. By default, the graph will contain a profile for each combination of group of regions and BAM file. In this example, we have 2 groups of regions (TssA and TssBiv) and 4 BAM files (2 samples and 2 controls).
 
-Since we only want to produce a single profile for the TssA and TssBiv groups of regions, we have to use the _design_ we produced previously. Other than the samples column that contains the names of the BAM files, there is only one column in the _design_ object. This means that there will only be 1 profile plotted for each group of regions (2 profiles in this example).
+Since we only want to produce a single profile for the TssA and TssBiv groups of regions, we have to use the `design` we produced previously. Other than the samples column that contains the names of the BAM files, there is only one column in the `design` object. This means that there will only be 1 profile plotted for each group of regions (2 profiles in this example).
 
 ```
 df <- mg$plot(design = design, bin_size = 10)
@@ -138,14 +138,14 @@ df <- mg$plot(design = design, bin_size = 10)
 
 ![H3K27ac graph](https://github.com/CharlesJB/metagene_img/blob/master/H3K27ac/H3K27ac_tssA_vs_tssBiv.png)
 
-The _metagene_ object can be saved:
+The `metagene` object can be saved:
 ```
 save(mg, file = "mg.RData")
 ```
 
 ### 5. _metagene_ graph TssA only
 
-If we only wanted to plot the profile for one group of region, we could have specified it using the _regions_group_ parameter. This parameter is a vector of the names of the regions we want to keep for the current _metagene_ plot.
+If we only wanted to plot the profile for one group of region, we could have specified it using the `regions_group` parameter. This parameter is a vector of the names of the regions we want to keep for the current _metagene_ plot.
 
 ```
 df <- mg$plot(design = design, regions_group = "TssA")
