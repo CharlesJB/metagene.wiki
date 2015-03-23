@@ -122,8 +122,6 @@ mg <- metagene$new(regions = regions, bam_files = bam_files, cores = 2)
 
 ### 4. _metagene_ graph TssA vs TssBis
 
-Produce the graphs
-
 The `plot()` function allows us to create a _metagene_ graph. By default, the graph will contain a profile for each combination of group of regions and BAM file. In this example, we have 2 groups of regions (TssA and TssBiv) and 4 BAM files (2 samples and 2 controls).
 
 Since we only want to produce a single profile for the TssA and TssBiv groups of regions, we have to use the `design` we produced previously. Other than the samples column that contains the names of the BAM files, there is only one column in the `design` object. This means that there will only be 1 profile plotted for each group of regions (2 profiles in this example).
