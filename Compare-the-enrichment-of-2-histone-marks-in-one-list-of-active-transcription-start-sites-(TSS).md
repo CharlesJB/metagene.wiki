@@ -1,4 +1,4 @@
-# Enrichment of the H3K27ac and H4K27me3 histone mark in active transcription start sites (TSS) #
+# Enrichment of the H3K27ac and H4K27me3 histone marks in active transcription start sites (TSS) #
 
 ## Introduction ##
 
