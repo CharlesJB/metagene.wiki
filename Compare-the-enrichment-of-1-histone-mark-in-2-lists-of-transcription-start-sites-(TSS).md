@@ -145,7 +145,7 @@ save(mg, file = "mg.RData")
 
 ### 5. _metagene_ graph TssA only
 
-If we only wanted to plot the profile for one group of region, we could have specified it using the regions_group parameter. This parameter is a vector of the names of the regions we want to keep for the current _metagene_ plot.
+If we only wanted to plot the profile for one group of region, we could have specified it using the _regions_group_ parameter. This parameter is a vector of the names of the regions we want to keep for the current _metagene_ plot.
 
 ```
 df <- mg$plot(design = design, regions_group = "TssA")
