@@ -12,7 +12,7 @@ Currently supported species are **human** and **mouse**.
 
 #### [Compare the enrichment of the H3K27ac histone mark in active and bivalent transcription start sites (TSS)](https://github.com/CharlesJB/metagene/wiki/Compare-the-enrichment-of-the-H3K27ac-histone-mark-in-active-and-bivalent-transcription-start-sites-(TSS))
 
-### [Compare the enrichment of 2 histone marks in a list of transcription start sites (TSS)](https://github.com/CharlesJB/metagene/wiki/Compare-the-enrichment-of-2-histone-marks-in-1-list-of-active-transcription-start-sites-%28TSS%29)
+#### [Compare the enrichment of 2 histone marks in a list of transcription start sites (TSS)](https://github.com/CharlesJB/metagene/wiki/Compare-the-enrichment-of-2-histone-marks-in-1-list-of-active-transcription-start-sites-%28TSS%29)
 
 ## How to do it… ##
 
