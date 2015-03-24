@@ -29,7 +29,9 @@ suppressMessages(library(metagene))
 
 ### 2. Load TSS of interests
    
-We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 2015), for more details on how the data were downloaded, please see the R/get_regions.R file. Two groups of regions, active TSS and bivalent TSS, will be used.
+We will use the TSS as defined by the Roadmap Consortium (Romanoski _et al._, 2015). For more details on how the data have been downloaded, please see the `R/get_regions.R` file. 
+
+Two groups of regions, active TSS and bivalent TSS, will be used.
 
    ```
    #data(TssA)   # Active TSS
@@ -74,7 +76,7 @@ Regions should look like that:
 
 ### 3. Loading ChIP-Seq dataset
 
-For the ChIP-Seq of the H3K27ac histone mark, we will use the [Add accessions] file from ENCODE. The `ENCFF000AKF.bam` and `ENCFF000AKI.bam` files are two replicates from the same experiment and `ENCFF000AHC.bam` and `ENCFF000AHD.bam` are the recommended control files.
+For the ChIP-Seq of the H3K27ac histone mark, we will use the `ENCFF000AKF`, `ENCFF000AKI`, `ENCFF000AHC` and  `ENCFF000AHD` files from ENCODE. The `ENCFF000AKF.bam` and `ENCFF000AKI.bam` files are two replicates from the same experiment and `ENCFF000AHC.bam` and `ENCFF000AHD.bam` are the recommended control files.
 
 ```
 bam_files <- c("../inst/extdata/ENCFF000AKF.bam",
