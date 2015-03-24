@@ -4,7 +4,7 @@
 
 There are 2 kinds of experimental designs that can be used for a _metagene_ analysis. This document will introduce the first kind, which is the comparison of two groups of regions from the same ChIP-Seq sample.
 
-In this vignette, the enrichment of the H3K27ac histone mark in two groups of transcription start sites (TSS), active and bivalent, will be compared. More information about those data can be found here : [http://egg2.wustl.edu/roadmap/web_portal/chr_state_learning.html#exp_18state](http://egg2.wustl.edu/roadmap/web_portal/chr_state_learning.html#exp_18state)
+In this vignette, the enrichment of the H3K27ac histone mark in two groups of transcription start sites (TSS), active and bivalent, will be compared. More information about those data can be found here : <br> [http://egg2.wustl.edu/roadmap/web_portal/chr_state_learning.html#exp_18state](http://egg2.wustl.edu/roadmap/web_portal/chr_state_learning.html#exp_18state)
 
 This example illustrates how metagene can statistically test differences between groups of profiles within an experiment.
 
