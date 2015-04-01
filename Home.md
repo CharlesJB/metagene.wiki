@@ -14,8 +14,6 @@ This package produces Metagene-like plots to compare the behavior of DNA-interac
 
 ## How to do it… ##
 
-#### [Calculate the profile of ChIP peaks binding to specific TSS regions ] (https://github.com/CharlesJB/metagene/wiki/Calculate-the-profile-of-ChIP-peaks-binding-to-specific-TSS-regions)
-
 #### [Extract ChIP-Seq profiles values from metagene output ](https://github.com/CharlesJB/metagene/wiki/Extract-ChIP-Seq-profiles-using-metagene)
 
 ## Authors ##
